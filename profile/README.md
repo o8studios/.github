@@ -8,13 +8,6 @@ The experimental side of <a href="https://github.com/o7studios">o7studios</a>, w
 
 <a href="https://discord.gg/2UTkYj26B4"><img height="48" src="https://raw.githubusercontent.com/o8studios/.github/main/profile/assets/button-discord.svg" alt="Join the Discord"></a>
 
-</div>
-
-<div align="center">
-
-<sub>
-<a href="https://discord.gg/2UTkYj26B4">Discord</a> |
-<a href="https://o7.studio">o7.studio</a>
-</sub>
+<sub><a href="https://o7.studio">o7.studio</a></sub>
 
 </div>
